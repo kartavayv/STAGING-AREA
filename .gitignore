@@ -1,4 +1,5 @@
 data/
+.v/
 
 */__pycache__
 
